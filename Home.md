@@ -1,0 +1,36 @@
+# `@neos21/neos-normalize` を使っている他リポジトリ
+
+https://github.com/search?q=user%3ANeos21+neos-normalize&type=Code
+
+- https://github.com/Neos21/neo.s21.xrea.com
+  - `package.json`
+  - `src/styles/index.scss`
+- https://github.com/Neos21/neos21.github.io
+  - `package.json`
+  - `styles.scss`
+- https://github.com/Neos21/hatena-blogs
+  - `package.json`
+  - `src/styles/Corredor.scss`
+  - `src/styles/ElMylar.scss`
+  - `src/styles/Murga.scss`
+- https://github.com/Neos21/about
+  - `package.json`
+  - `styles.scss`
+- https://github.com/Neos21/wiki
+  - `package.json`
+  - `src/styles.scss`
+- https://github.com/Neos21/ngx-markdown-wiki
+  - `package.json`
+  - `src/styles.scss`
+- https://github.com/Neos21/garbler
+  - `package.json`
+  - `src/styles.scss`
+- https://github.com/Neos21/vapour-sites
+  - `package.json`
+  - `src/vapour-1.scss`
+
+
+# 使っていないリポジトリ
+
+- https://github.com/Neos21/angular-utilities
+  - `src/styles.scss`
