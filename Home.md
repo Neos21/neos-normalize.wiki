@@ -34,3 +34,11 @@ https://github.com/search?q=user%3ANeos21+neos-normalize&type=Code
 
 - https://github.com/Neos21/angular-utilities
   - `src/styles.scss`
+
+
+# バージョン更新時の注意点
+
+- `README.md`・`index.html`
+  - CDN リンクにバージョン番号が入っているので合わせて直す
+- `LICENSE`・`index.html`
+  - Copyright の西暦を直す
