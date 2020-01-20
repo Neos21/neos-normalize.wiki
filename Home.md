@@ -1,6 +1,10 @@
 # `@neos21/neos-normalize` を使っている他リポジトリ
 
-https://github.com/search?q=user%3ANeos21+neos-normalize&type=Code
+- https://github.com/search?q=neos-normalize+user%3ANeos21&type=Code
+  - https://github.com/search?&q=Yu+Gothic+user%3ANeos21&type=Code
+  - https://github.com/search?q=%E6%B8%B8%E3%82%B4%E3%82%B7%E3%83%83%E3%82%AF+user%3ANeos21&type=Code
+
+---
 
 - https://github.com/Neos21/neo.s21.xrea.com
   - `package.json`
