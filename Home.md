@@ -32,6 +32,8 @@
 - https://github.com/Neos21/vapour-sites
   - `package.json`
   - `src/vapour-1.scss`
+- https://github.com/Neos21/neos-dream
+  - `styles.css` (`min.css` を手動結合)
 
 
 # 使っていないがフォント指定があるリポジトリ
