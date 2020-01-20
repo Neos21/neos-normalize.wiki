@@ -1,4 +1,4 @@
-# `@neos21/neos-normalize` を使っている他リポジトリ
+# Neo's Normalize を使っているリポジトリ
 
 - https://github.com/search?q=neos-normalize+user%3ANeos21&type=Code
   - https://github.com/search?&q=Yu+Gothic+user%3ANeos21&type=Code
@@ -34,10 +34,16 @@
   - `src/vapour-1.scss`
 
 
-# 使っていないリポジトリ
+# 使っていないがフォント指定があるリポジトリ
 
 - https://github.com/Neos21/angular-utilities
   - `src/styles.scss`
+- https://github.com/Neos21/neos-ruby-bookmarks
+  - `index.rb`
+- https://github.com/Neos21/neos-php-twitter
+  - `index.php`
+- https://github.com/Neos21/dotfiles
+  - `ChromeMarkdownPreviewPlus.css`
 
 
 # バージョン更新時の注意点
